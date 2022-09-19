@@ -13,6 +13,7 @@
 * Por que instalar JDK? <br>
 Basicamente o Kit de Desenvolvimento Java, e é um conjunto de utilitários que permitem criar sistemas de software para a plataforma Java. É composto por compilador e bibliotecas. Logo abaixo você verá o link para o download e o guia para instalação:
 https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
+<br>
 
  1) 
 ![image](https://user-images.githubusercontent.com/83841092/190936308-a701add1-4338-4a89-83e1-3762224e5f8c.png)
