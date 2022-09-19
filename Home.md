@@ -8,3 +8,5 @@
 <h1 align = "center"> Instalação das Tecnologias Aplicadas</h1>
 
 https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
+
+https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-windows-x64.exe
