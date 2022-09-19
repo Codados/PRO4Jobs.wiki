@@ -11,9 +11,8 @@
 <h2 align = "center">JDK - Java Development Kit</h2>
 
 * Por que instalar JDK? <br>
-Basicamente o Kit de Desenvolvimento Java, e é um conjunto de utilitários que permitem criar sistemas de software para a plataforma Java. É composto por compilador e bibliotecas. Logo abaixo você verá o link para o download e o guia para instalação:
+Basicamente o Kit de Desenvolvimento Java, e é um conjunto de utilitários que permitem criar sistemas de software para a plataforma Java. É composto por compilador e bibliotecas. Logo abaixo você verá o link para o download e o guia para instalação:<br>
 https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
-<br>
 
  1) 
 ![image](https://user-images.githubusercontent.com/83841092/190936308-a701add1-4338-4a89-83e1-3762224e5f8c.png)
@@ -27,9 +26,9 @@ https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
  4) Para verificar que foi instalado e a versão digite no CMD "java -version":
 ![image](https://user-images.githubusercontent.com/83841092/190936511-623481b8-c080-47de-8968-f57b1b6d598f.png)
 
-<h2 align = "center">Netbeans 15</h2><br>
+<h2 align = "center">Apache Netbeans IDE 15</h2><br>
 
-Segue abaixo o link para download do Netbeans 15:
+Segue abaixo o link para download do Netbeans 15:<br>
 https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-windows-x64.exe
 
  1) 
@@ -40,7 +39,3 @@ https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-
 
 
  3) Pronto, sua instalação está completa!
-
-
-
-
