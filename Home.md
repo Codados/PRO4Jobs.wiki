@@ -3,3 +3,8 @@
 
 * O Projeto de API do Segundo Semestre de Banco de Dados utiliza a linguagem de programação Java pois é a tecnologia as disciplinas deste Semestre;
 * Além de que Java é muito utilizado por ser portátil, ou seja, pode ser executado em diferentes dispositivos, como: Computador, Tablet, Celular etc.
+
+
+<h1 align = "center"> Instalação das Tecnologias Aplicadas</h1>
+
+https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
