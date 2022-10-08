@@ -42,7 +42,7 @@ https://www.apachefriends.org/pt_br/index.html
 
 2)Após executar o instalador, instale o XAMPP clicando nos botões: next -> next -> next -> install.
 
-<h1 align = "center"> Execução dos aplicativos para funcionar o projeto</h1>
+<h1 align = "center"> Execução das tecnologias para o funcionamento do projeto</h1>
 <h2 align = "center">Workbench</h2><br>
 
 1) Abra o XAMPP e inicie o Apache e o MySQL;
