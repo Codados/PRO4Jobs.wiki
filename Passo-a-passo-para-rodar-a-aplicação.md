@@ -1,12 +1,9 @@
-<h1 align = "center"> Passos para rodar o projeto</h1>
+<h1 align = "center"> Instalação Tecnologias para a execução do projeto</h1>
 <br>
 
-* Para executar o PRO4Jobs, é necessário a instalação do jdk, workbench e xampp;
-* Além de que Java é muito utilizado por ser portátil, ou seja, pode ser executado em diferentes dispositivos, como: Computador, Tablet, Celular etc.
-
-
-<h1 align = "center"> Instalação das Tecnologias Aplicadas</h1>
-
+* Instale o JDK;
+* Instale o MySQL Workbench;
+* Instale o Xampp.
 
 <h2 align = "center">JDK - Java Development Kit</h2>
 
@@ -26,8 +23,33 @@ https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
  4) Para verificar que foi instalado e a versão digite no CMD "java -version":
 ![image](https://user-images.githubusercontent.com/83841092/190936511-623481b8-c080-47de-8968-f57b1b6d598f.png)
 
-<h2 align = "center">Apache Netbeans IDE 15</h2><br>
+<h2 align = "center">Workbench</h2><br>
 
-Segue abaixo o link para download do Netbeans 15:<br>
-https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-windows-x64.exe
+Segue abaixo o link para download do MySQL Workbench:<br>
+https://dev.mysql.com/downloads/workbench/
+
+1)Baixe o instalador conforme o seu sistema operacional; 
+
+2)Após executar o instalador, instale o Workbench clicando nos botões: next -> next -> next -> install. 
+
+
+<h2 align = "center">XAMPP</h2><br>
+
+Segue abaixo o link para download do XAMPP:<br>
+https://www.apachefriends.org/pt_br/index.html
+
+1)Baixa o instalador conforme o seu sistema operacional;
+
+2)Após executar o instalador, instale o XAMPP clicando nos botões: next -> next -> next -> install.
+
+<h1 align = "center"> Execução dos aplicativos para funcionar o projeto</h1>
+<h2 align = "center">Workbench</h2><br>
+
+1) Abra o XAMPP e inicie o Apache e o MySQL;
+
+2) Abra o Workbench e crie uma nova conexão, é necessário inserir um nome para a conexão; 
+
+
+
+
 
