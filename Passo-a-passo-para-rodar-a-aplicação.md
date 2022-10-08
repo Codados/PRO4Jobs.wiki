@@ -31,11 +31,3 @@ https://download.oracle.com/java/18/latest/jdk-18_windows-x64_bin.exe
 Segue abaixo o link para download do Netbeans 15:<br>
 https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-windows-x64.exe
 
- 1) 
-![image](https://user-images.githubusercontent.com/83841092/190936881-6c316d5a-8547-4755-8dd1-9892cafb7870.png)
-
- 2)
-![image](https://user-images.githubusercontent.com/83841092/190936948-f45f4dcd-5c1e-4eed-a5a6-46a607a05913.png)
-
-
- 3) Pronto, sua instalação está completa!
