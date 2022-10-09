@@ -49,7 +49,11 @@ https://www.apachefriends.org/pt_br/index.html
 
 2) Abra o Workbench e crie uma nova conexão, é necessário inserir um nome para a conexão; 
 
+3) Em seguida, copie o código do arquivo "banco.sql" e execute-o.
 
 
+<h2 align = "center">PHPMyAdmin</h2><br>
 
 
+* Na aba de seu navegador digite "http://localhost/phpmyadmin" para acessar o banco de dados.
+* Após fazer execuções na sistema java, a pessoa pode conferir se os dados realmente foram salvos. 
