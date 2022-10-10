@@ -45,7 +45,7 @@ https://www.apachefriends.org/pt_br/index.html
 <h1 align = "center"> Execução das tecnologias para o funcionamento do projeto</h1>
 <h2 align = "center">XAMPP</h2><br>
 
-1) Abra o XAMPP e inicie o Apache e o MySQL;
+1) Abra o XAMPP e inicie o Apache e o MySQL.
 
 <h2 align = "center">WORKBENCH</h2><br>
 
@@ -57,5 +57,5 @@ https://www.apachefriends.org/pt_br/index.html
 <h2 align = "center">PHPMyAdmin</h2><br>
 
 
-* Na aba de seu navegador digite "http://localhost/phpmyadmin" para acessar o banco de dados.
+* Na aba de seu navegador digite "http://localhost/phpmyadmin" para acessar o banco de dados;
 * Após fazer execuções na sistema java, a pessoa pode conferir se os dados realmente foram salvos. 
