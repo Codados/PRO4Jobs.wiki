@@ -43,13 +43,15 @@ https://www.apachefriends.org/pt_br/index.html
 2)Após executar o instalador, instale o XAMPP clicando nos botões: next -> next -> next -> install.
 
 <h1 align = "center"> Execução das tecnologias para o funcionamento do projeto</h1>
-<h2 align = "center">Workbench</h2><br>
+<h2 align = "center">XAMPP</h2><br>
 
 1) Abra o XAMPP e inicie o Apache e o MySQL;
 
-2) Abra o Workbench e crie uma nova conexão, é necessário inserir um nome para a conexão; 
+<h2 align = "center">WORKBENCH</h2><br>
 
-3) Em seguida, copie o código do arquivo "banco.sql" e execute-o.
+1) Abra o Workbench e crie uma nova conexão, é necessário inserir um nome para a conexão; 
+
+2) Em seguida, copie o código do arquivo "banco.sql" e execute-o.
 
 
 <h2 align = "center">PHPMyAdmin</h2><br>
