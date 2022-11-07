@@ -39,3 +39,7 @@ https://dlcdn.apache.org/netbeans/netbeans-installers/15/Apache-NetBeans-15-bin-
 
 
  3) Pronto, sua instalação está completa!
+
+#Para gerar relatorios:
+
+Va ao localhost do seu banco de dados e va em exportar, depois disso terá seu relatório!
